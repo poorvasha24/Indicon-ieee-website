@@ -102,13 +102,22 @@ export function createInitialExperienceState(): ExperienceState {
   };
 }
 
+export function getActiveBooksSpec(
+  archives: Record<string, { events: readonly unknown[] }>
+): BookSpec[] {
+  return BOOKS_SPEC.filter(
+    (book) => (archives[book.year]?.events.length ?? 0) > 0
+  );
+}
+
 export function handleShelfPointerClick(
   state: ExperienceState,
-  clickedBookYear: string | null
+  clickedBookYear: string | null,
+  availableBooks: readonly BookSpec[] = BOOKS_SPEC
 ): ExperienceState {
   if (state.mode === 'shelf') {
     if (!clickedBookYear) return state;
-    const valid = BOOKS_SPEC.some((b) => b.year === clickedBookYear);
+    const valid = availableBooks.some((b) => b.year === clickedBookYear);
     if (!valid) return state;
     return {
       ...state,

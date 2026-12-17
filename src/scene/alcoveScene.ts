@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
+import { ARCHIVE_DATA } from '../data/archives';
 import {
   BOOK_DIMENSIONS,
   BOOKS_SPEC,
@@ -13,6 +14,7 @@ import {
   computeFocusedBookPose,
   computeOpeningTimeline,
   createInitialExperienceState,
+  getActiveBooksSpec,
   handleShelfPointerClick,
   returnToShelf as reduceReturnToShelf,
 } from './bookState';
@@ -873,7 +875,8 @@ export function mountAlcoveScene(
     return entry;
   }
 
-  BOOKS_SPEC.forEach((spec, idx) => createInteractiveBook(spec, idx));
+  const activeBooksSpec = getActiveBooksSpec(ARCHIVE_DATA);
+  activeBooksSpec.forEach((spec, idx) => createInteractiveBook(spec, idx));
 
   // -------------------------------------------------------------------------
   // 4. Realistic 3D Botanical Foliage: Veined Ivy, Serrated Ferns & Flowers
@@ -1962,7 +1965,7 @@ export function mountAlcoveScene(
 
     updatePointerFromEvent(e);
     const clickedYear = pickBookYearAtPointer();
-    const nextState = handleShelfPointerClick(expState, clickedYear);
+    const nextState = handleShelfPointerClick(expState, clickedYear, activeBooksSpec);
     if (nextState !== expState) {
       expState = nextState;
       refreshHover();

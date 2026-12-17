@@ -283,7 +283,55 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
           { label: 'Prototype Engineering', tone: 'cyan' },
           { label: 'Collaborative Solutions', tone: 'emerald' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2022-technovacion/01-inaugural.jpeg',
+          '/photos/2022-technovacion/02-chief-guest.jpeg',
+          '/photos/2022-technovacion/03-dreams-to-products.jpeg',
+          '/photos/2022-technovacion/04-day-1.jpeg',
+          '/photos/2022-technovacion/05-day-2.jpeg',
+          '/photos/2022-technovacion/06-day-3.jpeg',
+          '/photos/2022-technovacion/07-session-snapshot.jpeg',
+          '/photos/2022-technovacion/08-felicitation.jpeg',
+          '/photos/2022-technovacion/09-valedictory.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: 'Technovacion 2022 — Inaugural Session',
+            subtitle: 'Opening ceremony of the 3-day technical innovation showcase · May 16, 2022',
+          },
+          {
+            title: 'Technovacion 2022 — Chief Guest Address',
+            subtitle: 'Distinguished guest keynote and mentoring remarks · May 16–18, 2022',
+          },
+          {
+            title: 'Dreams to Products Showcase',
+            subtitle: 'Turning student engineering concepts into working prototypes · Technovacion 2022',
+          },
+          {
+            title: 'Day 1 — Ideation & Prototype Kickoff',
+            subtitle: 'May 16, 2022 · Sri Sai Ram Engineering College',
+          },
+          {
+            title: 'Day 2 — Collaborative Engineering Build',
+            subtitle: 'May 17, 2022 · Mentored reviews with Dr. S. Sankari & Dr. Soma Prathibha',
+          },
+          {
+            title: 'Day 3 — Final Demonstrations & Evaluation',
+            subtitle: 'May 18, 2022 · Student team presentations and prototype testing',
+          },
+          {
+            title: 'Technovacion 2022 — Session Highlights',
+            subtitle: 'Participants and mentors during the innovation showcase · May 16, 2022',
+          },
+          {
+            title: 'Felicitation Ceremony',
+            subtitle: 'Honoring mentors, guests, and contributing organizers · Technovacion 2022',
+          },
+          {
+            title: 'Valedictory Ceremony',
+            subtitle: 'Closing celebration of Technovacion 2022 · May 18, 2022',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2022-event-2',
           'Technovacion 2022',
@@ -343,7 +391,65 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
           { label: 'Innovation Challenge', tone: 'cyan' },
           { label: 'Sustainability & Social Tech', tone: 'emerald' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2022-yesist12/01-yesist12.jpg',
+          '/photos/2022-yesist12/02-inaugural.jpg',
+          '/photos/2022-yesist12/03-inaugural-assembly.jpg',
+          '/photos/2022-yesist12/04-chief-guest.jpg',
+          '/photos/2022-yesist12/05-student-presentation.jpg',
+          '/photos/2022-yesist12/06-img-1423.jpg',
+          '/photos/2022-yesist12/07-img-1474.jpg',
+          '/photos/2022-yesist12/08-img-1519.jpg',
+          '/photos/2022-yesist12/09-showcase-snapshot.jpeg',
+          '/photos/2022-yesist12/10-felicitation.jpg',
+          '/photos/2022-yesist12/11-felicitation-2.jpg',
+        ],
+        photoCaptions: [
+          {
+            title: 'IEEE YESIST12 2022 — Flagship Overview',
+            subtitle: 'International Innovation Challenge · July 27–30, 2022',
+          },
+          {
+            title: 'IEEE YESIST12 2022 — Inaugural Ceremony',
+            subtitle: 'Opening session of the international talent & social innovation track',
+          },
+          {
+            title: 'Inaugural Assembly & Delegations',
+            subtitle: 'Student teams and faculty coordinators gathered for the opening address',
+          },
+          {
+            title: 'Chief Guest Address',
+            subtitle: 'Keynote insights on humanitarian engineering and sustainable innovation',
+          },
+          {
+            title: 'Student Prototype Presentation',
+            subtitle: 'Teams pitching applied technology solutions to the IEEE YESIST12 jury',
+          },
+          {
+            title: 'Innovation Challenge — Jury & Team Review I',
+            subtitle: 'IEEE YESIST12 2022 · Evaluation & technical demonstration',
+          },
+          {
+            title: 'Innovation Challenge — Jury & Team Review II',
+            subtitle: 'IEEE YESIST12 2022 · Cross-institutional showcase',
+          },
+          {
+            title: 'Innovation Challenge — Exhibition Highlights',
+            subtitle: 'IEEE YESIST12 2022 · Student engineering prototypes',
+          },
+          {
+            title: 'IEEE YESIST12 2022 — Chapter Coordination Snapshot',
+            subtitle: 'Pre-event coordination & student showcase preparation · July 2022',
+          },
+          {
+            title: 'Felicitation & Recognition I',
+            subtitle: 'Honoring IEEE YESIST12 2022 dignitaries and evaluation panel',
+          },
+          {
+            title: 'Felicitation & Recognition II',
+            subtitle: 'Closing honors and commemorative moments · IEEE YESIST12 2022',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2022-event-3',
           'IEEE YESIST12 2022 (International Innovation Challenge)',
@@ -403,7 +509,25 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
           { label: 'Startup Ecosystems', tone: 'amber' },
           { label: 'Career Readiness', tone: 'cyan' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2022-current-trends-it/01-seminar-poster.jpg',
+          '/photos/2022-current-trends-it/02-industry-session-1.jpg',
+          '/photos/2022-current-trends-it/03-industry-session-2.jpg',
+        ],
+        photoCaptions: [
+          {
+            title: 'Official Seminar Invitation & Poster',
+            subtitle: 'Current Trends in IT Industry and Startups · August 26, 2022',
+          },
+          {
+            title: 'Industry Expert Session — Frame I',
+            subtitle: 'Mr. Gajendran Ganesapandian addressing engineering undergraduates',
+          },
+          {
+            title: 'Industry Expert Session — Frame II',
+            subtitle: 'Discussion on software architectures, startups, and career readiness',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2022-event-4',
           'Current Trends in IT Industry and Startups – 2022',
@@ -461,7 +585,40 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
           { label: 'Algorithms & Problem Solving', tone: 'cyan' },
           { label: 'IEEE Student Teams', tone: 'amber' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2022-ieeextreme-16/01-ieee-xtreme.jpeg',
+          '/photos/2022-ieeextreme-16/02-sprint-072142.jpeg',
+          '/photos/2022-ieeextreme-16/03-sprint-072159.jpeg',
+          '/photos/2022-ieeextreme-16/04-sprint-093637.jpeg',
+          '/photos/2022-ieeextreme-16/05-sprint-162719.jpeg',
+          '/photos/2022-ieeextreme-16/06-sprint-165823.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: 'IEEE Xtreme 16.0 — Chapter Participation',
+            subtitle: 'Global 24-Hour Competitive Programming Contest · October 22–23, 2022',
+          },
+          {
+            title: 'Morning Kickoff & Setup (07:21)',
+            subtitle: 'Teams beginning the 24-hour algorithmic programming marathon · Oct 22, 2022',
+          },
+          {
+            title: 'Early Coding Rounds (07:21)',
+            subtitle: 'Initial problem triage and collaborative coding setup · Oct 22, 2022',
+          },
+          {
+            title: 'Mid-Morning Sprint (09:36)',
+            subtitle: 'Student teams solving data-structure & optimization challenges · Oct 22, 2022',
+          },
+          {
+            title: 'Afternoon Endurance Session (16:27)',
+            subtitle: 'Sustained pair debugging under live global leaderboard scoring · Oct 22, 2022',
+          },
+          {
+            title: 'Evening Contest Progress (16:58)',
+            subtitle: 'Proctored IEEE Student Branch coding teams in action · Oct 22, 2022',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2022-event-5',
           'IEEE Xtreme Programming Competition 16.0',
@@ -521,7 +678,15 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
           { label: 'Student Research', tone: 'cyan' },
           { label: 'Leadership Conclave', tone: 'amber' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2022-espire/01-espire-nov26.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: 'E-Spire (Journey with IEEE) — Conclave Archive',
+            subtitle: 'November 26, 2022 · Resource Person: Dr. A. Darwin Jose Raju',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2022-event-6',
           'E-Spire (Journey with IEEE)',
@@ -576,7 +741,15 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
           { label: 'Analytical Reasoning', tone: 'cyan' },
           { label: 'Community Culture', tone: 'amber' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2022-quora-quiz-books/01-quora-quiz-books.jpg',
+        ],
+        photoCaptions: [
+          {
+            title: 'Quora Quiz on Books — Chapter Challenge',
+            subtitle: 'December 20, 2022 · Hosted by Sahana K V · Sri Sai Ram Engineering College',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2022-event-7',
           'Quora Quiz on Books',
@@ -597,7 +770,7 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
     editionTitle: 'Navy Edition',
     institution: 'Sri Sai Ram Engineering College',
     summary:
-      'Ten standalone chapter sessions including Quora Quiz on Puzzlers, Data Science workshops, IMPACT Talks 1.0 & 2.0, AI Seminar, 21st Century Learning & NEP Webinars, and Blockchain Expert Talk.',
+      'Nine standalone chapter sessions including Quora Quiz on Puzzlers, Data Science workshops, IMPACT Talks 1.0 & 2.0, AI Seminar, 21st Century Learning & NEP Webinars, and Blockchain Expert Talk.',
     events: [
       {
         id: '2023-event-1',
@@ -640,7 +813,15 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
           { label: 'Problem-Solving Agility', tone: 'cyan' },
           { label: 'Peer Collaboration', tone: 'amber' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2023-quora-puzzlers/01-quora-puzzlers.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: 'Quora Quiz on Puzzlers — Event Archive',
+            subtitle: 'February 2, 2023 · Hosted by Sahana K V · Sri Sai Ram Engineering College',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2023-event-1',
           'Quora Quiz on Puzzlers',
@@ -718,7 +899,70 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
               'Statistical inference basics and end-to-end guided data science exercises.',
           },
         ],
-        photos: [],
+        photos: [
+          '/photos/2023-data-science-basics/s1-01.jpg',
+          '/photos/2023-data-science-basics/s1-02.jpeg',
+          '/photos/2023-data-science-basics/s1-03.jpeg',
+          '/photos/2023-data-science-basics/s1-04.jpeg',
+          '/photos/2023-data-science-basics/s2-01.jpg',
+          '/photos/2023-data-science-basics/s2-02.jpg',
+          '/photos/2023-data-science-basics/s2-03.jpg',
+          '/photos/2023-data-science-basics/s2-04.jpg',
+          '/photos/2023-data-science-basics/s3-01.jpeg',
+          '/photos/2023-data-science-basics/s3-02.jpeg',
+          '/photos/2023-data-science-basics/s3-03.jpeg',
+          '/photos/2023-data-science-basics/s3-04.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: 'Session 1 — Data Preprocessing & Python Foundations (1/4)',
+            subtitle: 'Session 1 · June 10, 2023 · Resource Person: Ms. Dharshini S',
+          },
+          {
+            title: 'Session 1 — Data Preprocessing & Python Foundations (2/4)',
+            subtitle: 'Session 1 · June 10, 2023 · Python notebook setup & dataset ingestion',
+          },
+          {
+            title: 'Session 1 — Data Preprocessing & Python Foundations (3/4)',
+            subtitle: 'Session 1 · June 10, 2023 · Hands-on tabular data cleaning lab',
+          },
+          {
+            title: 'Session 1 — Data Preprocessing & Python Foundations (4/4)',
+            subtitle: 'Session 1 · June 10, 2023 · Guided student exercises',
+          },
+          {
+            title: 'Session 2 — Exploratory Data Analysis (1/4)',
+            subtitle: 'Session 2 · June 17, 2023 · Resource Person: Ms. Dharshini S',
+          },
+          {
+            title: 'Session 2 — Exploratory Data Analysis (2/4)',
+            subtitle: 'Session 2 · June 17, 2023 · Visualizing feature distributions & trends',
+          },
+          {
+            title: 'Session 2 — Exploratory Data Analysis (3/4)',
+            subtitle: 'Session 2 · June 17, 2023 · Correlation analysis & lab walkthrough',
+          },
+          {
+            title: 'Session 2 — Exploratory Data Analysis (4/4)',
+            subtitle: 'Session 2 · June 17, 2023 · Cohort participation & Q&A',
+          },
+          {
+            title: 'Session 3 — Statistical Foundations & Applied Workflows (1/4)',
+            subtitle: 'Session 3 · June 25, 2023 · Resource Person: Ms. Dharshini S',
+          },
+          {
+            title: 'Session 3 — Statistical Foundations & Applied Workflows (2/4)',
+            subtitle: 'Session 3 · June 25, 2023 · Statistical inference & applied modeling',
+          },
+          {
+            title: 'Session 3 — Statistical Foundations & Applied Workflows (3/4)',
+            subtitle: 'Session 3 · June 25, 2023 · End-to-end guided data science lab',
+          },
+          {
+            title: 'Session 3 — Statistical Foundations & Applied Workflows (4/4)',
+            subtitle: 'Session 3 · June 25, 2023 · Workshop wrap-up & participant cohort',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2023-event-2',
           'Hands-on Workshop on Data Science Basics (Sessions 1–3)',
@@ -771,7 +1015,30 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
           { label: 'Proposal Writing', tone: 'cyan' },
           { label: 'IMPACT Series 1.0', tone: 'amber' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2023-impact-talk-1/01-impact-1.jpg',
+          '/photos/2023-impact-talk-1/02-impact-2.jpg',
+          '/photos/2023-impact-talk-1/03-impact-3.jpg',
+          '/photos/2023-impact-talk-1/04-impact-4.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: 'IMPACT Talk 1.0 — Session Frame 1',
+            subtitle: 'August 5, 2023 · IEEE Funding Opportunities with Mr. Chidambara Raja G',
+          },
+          {
+            title: 'IMPACT Talk 1.0 — Session Frame 2',
+            subtitle: 'August 5, 2023 · Grant proposal strategy & project planning',
+          },
+          {
+            title: 'IMPACT Talk 1.0 — Session Frame 3',
+            subtitle: 'August 5, 2023 · Practitioner mentorship & budget guidance',
+          },
+          {
+            title: 'IMPACT Talk 1.0 — Session Frame 4',
+            subtitle: 'August 5, 2023 · Student Q&A and chapter highlights',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2023-event-3',
           'IMPACT Talk 1.0 – IEEE Funding Opportunities',
@@ -826,7 +1093,15 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
           { label: 'Global IEEE Initiatives', tone: 'cyan' },
           { label: 'IMPACT Series 2.0', tone: 'cyan' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2023-impact-talk-2/01-impact-series-2.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: 'IMPACT Talk 2.0 — Exploring IEEE Initiatives',
+            subtitle: 'August 12, 2023 · Alumni Mentor: Mr. Niranjan Kumar S',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2023-event-4',
           'IMPACT Talk 2.0 – Exploring IEEE Initiatives',
@@ -881,7 +1156,30 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
           { label: 'Applied Data Science', tone: 'cyan' },
           { label: 'Fall Lab Cohort', tone: 'amber' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2023-data-science-fall/01-fall-1.jpg',
+          '/photos/2023-data-science-fall/02-fall-2.jpg',
+          '/photos/2023-data-science-fall/03-fall-3.jpeg',
+          '/photos/2023-data-science-fall/04-fall-4.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: 'Fall Data Science Workshop — Lab Frame 1',
+            subtitle: 'September 13, 2023 · Instructor: Ms. Dharshini S',
+          },
+          {
+            title: 'Fall Data Science Workshop — Lab Frame 2',
+            subtitle: 'September 13, 2023 · Feature engineering & data manipulation',
+          },
+          {
+            title: 'Fall Data Science Workshop — Lab Frame 3',
+            subtitle: 'September 13, 2023 · Applied implementation walkthrough',
+          },
+          {
+            title: 'Fall Data Science Workshop — Lab Frame 4',
+            subtitle: 'September 13, 2023 · Fall cohort hands-on session',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2023-event-5',
           'Hands-on Workshop on Data Science (Fall Session)',
@@ -936,7 +1234,30 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
           { label: 'Research & Pedagogy', tone: 'emerald' },
           { label: 'Software Systems', tone: 'cyan' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2023-ai-seminar/01-ai-seminar-1.jpeg',
+          '/photos/2023-ai-seminar/02-ai-seminar-2.jpeg',
+          '/photos/2023-ai-seminar/03-ai-seminar-3.jpeg',
+          '/photos/2023-ai-seminar/04-ai-seminar-4.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: "Seminar on AI's Vital Role — Frame 1",
+            subtitle: 'September 20, 2023 · Distinguished Speaker: Dr. Nalin Sharda',
+          },
+          {
+            title: "Seminar on AI's Vital Role — Frame 2",
+            subtitle: 'September 20, 2023 · AI in higher education & research workflows',
+          },
+          {
+            title: "Seminar on AI's Vital Role — Frame 3",
+            subtitle: 'September 20, 2023 · Next-generation intelligent software systems',
+          },
+          {
+            title: "Seminar on AI's Vital Role — Frame 4",
+            subtitle: 'September 20, 2023 · Faculty & student seminar interaction',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2023-event-6',
           "Seminar on AI's Vital Role in the Future",
@@ -991,7 +1312,15 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
           { label: 'Outcome-Based Education', tone: 'emerald' },
           { label: 'Interdisciplinary Learning', tone: 'cyan' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2023-webinar-21st-century/01-webinar-21st-century.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: 'Webinar on 21st Century Learning Skills',
+            subtitle: 'September 29, 2023 · Keynote Educator: Dr. Ramalatha Marimuthu',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2023-event-7',
           'Webinar on 21st Century Learning Skills',
@@ -1006,61 +1335,8 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
         ),
       },
       {
-        id: '2023-event-8',
-        eventNumber: 8,
-        title: 'Webinar on Data Science Fundamentals',
-        categoryBadge: 'Virtual Technical Track',
-        categoryTone: 'cyan',
-        meta: 'October 7, 2023 · Virtual Technical Session',
-        dateBadge: 'October 7, 2023',
-        dateVenue: 'Online Technical Session',
-        speakerBadge: 'Technical Mentors',
-        resourcePersons: 'IEEE Education Society Data Science Mentors',
-        committeeBadge: 'Organizing Host',
-        organizingCommittee: 'IEEE Education Society SEC Student Branch Chapter',
-        description:
-          'Foundational virtual session covering core principles of data analytics, machine learning pipelines, and data-driven problem solving.',
-        overviewSegments: [
-          s('Foundational virtual session introducing '),
-          s('data analytics principles', 'cyan'),
-          s(', structured '),
-          s('machine learning pipelines', 'cyan'),
-          s(', and end-to-end data-driven decision workflows.'),
-        ],
-        overviewBullets: [
-          {
-            label: 'ML Pipeline Basics',
-            text: 'From raw data collection and cleaning through baseline predictive evaluation.',
-            tone: 'cyan',
-          },
-          {
-            label: 'Open Access',
-            text: 'Virtual format enabling broad first- and second-year student participation.',
-            tone: 'amber',
-          },
-        ],
-        highlightChips: [
-          { label: 'Data Analytics', tone: 'cyan' },
-          { label: 'ML Pipelines', tone: 'cyan' },
-          { label: 'Virtual Workshop', tone: 'amber' },
-        ],
-        photos: [],
-        defaultSlides: buildThemedPlates(
-          '2023-event-8',
-          'Webinar on Data Science Fundamentals',
-          'October 7, 2023 · Virtual Technical Session',
-          'workshop',
-          { sky: '#dfe5ee', paper: '#f5eedb', ink: '#171d29', accent: '#203e6f' },
-          [
-            'Core Principles of Data Analytics & Pipelines',
-            'Machine Learning Foundations & Workflow Walkthrough',
-            'Data-Driven Problem Solving for Student Members',
-          ]
-        ),
-      },
-      {
         id: '2023-event-9',
-        eventNumber: 9,
+        eventNumber: 8,
         title: 'Webinar on National Education Policy (NEP)',
         categoryBadge: 'Education Policy Track',
         categoryTone: 'emerald',
@@ -1099,7 +1375,25 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
           { label: 'Curriculum Reforms', tone: 'cyan' },
           { label: 'SDG 4 Alignment', tone: 'emerald' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2023-webinar-nep/01-nep-1.jpeg',
+          '/photos/2023-webinar-nep/02-nep-2.jpeg',
+          '/photos/2023-webinar-nep/03-nep-3.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: 'Webinar on National Education Policy (NEP) — Frame 1',
+            subtitle: 'November 16, 2023 · Resource Person: Dr. Prashant R. Nair',
+          },
+          {
+            title: 'Webinar on National Education Policy (NEP) — Frame 2',
+            subtitle: 'November 16, 2023 · Multidisciplinary curriculum frameworks & reforms',
+          },
+          {
+            title: 'Webinar on National Education Policy (NEP) — Frame 3',
+            subtitle: 'November 16, 2023 · Academic session & participant discussion',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2023-event-9',
           'Webinar on National Education Policy (NEP)',
@@ -1115,7 +1409,7 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
       },
       {
         id: '2023-event-10',
-        eventNumber: 10,
+        eventNumber: 9,
         title: 'Expert Talk on Blockchain – Cryptocurrency & Use Cases',
         categoryBadge: 'Expert Technical Talk',
         categoryTone: 'cyan',
@@ -1154,7 +1448,25 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
           { label: 'Cryptographic Security', tone: 'cyan' },
           { label: 'Enterprise Use Cases', tone: 'amber' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2023-blockchain-talk/01-blockchain-1.jpeg',
+          '/photos/2023-blockchain-talk/02-blockchain-2.jpeg',
+          '/photos/2023-blockchain-talk/03-blockchain-3.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: 'Expert Talk on Blockchain — Frame 1',
+            subtitle: 'November 30, 2023 · Resource Person: Dr. Thangavel Murugan',
+          },
+          {
+            title: 'Expert Talk on Blockchain — Frame 2',
+            subtitle: 'November 30, 2023 · Distributed ledgers & cryptographic security',
+          },
+          {
+            title: 'Expert Talk on Blockchain — Frame 3',
+            subtitle: 'November 30, 2023 · Enterprise use cases & student Q&A',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2023-event-10',
           'Expert Talk on Blockchain – Cryptocurrency & Use Cases',
@@ -1175,7 +1487,7 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
     editionTitle: 'Cognac Edition',
     institution: 'Sri Sai Ram Engineering College',
     summary:
-      'Deep Learning Boot Camp, Career Compass engineering orientation, and chapter governance milestones documented in the 2023–2024 Triumph Record.',
+      'Deep Learning Boot Camp, Career Compass engineering orientation, Boot Camp on Learning Experience Design (LXD), and Zenith 2024 Outreach.',
     events: [
       {
         id: '2024-event-1',
@@ -1234,7 +1546,50 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
               'Training pipelines, optimization tuning, and hands-on deep learning project builds.',
           },
         ],
-        photos: [],
+        photos: [
+          '/photos/2024-deep-learning-bootcamp/01-bootcamp-poster.jpg',
+          '/photos/2024-deep-learning-bootcamp/02-dl-112204.jpeg',
+          '/photos/2024-deep-learning-bootcamp/03-dl-112220.jpeg',
+          '/photos/2024-deep-learning-bootcamp/04-dl-112223.jpeg',
+          '/photos/2024-deep-learning-bootcamp/05-dl-112225.jpeg',
+          '/photos/2024-deep-learning-bootcamp/06-dl-112227.jpeg',
+          '/photos/2024-deep-learning-bootcamp/07-dl-112229.jpeg',
+          '/photos/2024-deep-learning-bootcamp/08-dl-112234.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: 'Two Days Boot Camp on Deep Learning — Official Poster',
+            subtitle: 'February 29 & March 1, 2024 · Sri Sai Ram Engineering College',
+          },
+          {
+            title: 'Deep Learning Bootcamp — Session Record 1',
+            subtitle: 'Neural network architectures & hands-on lab walkthrough',
+          },
+          {
+            title: 'Deep Learning Bootcamp — Session Record 2',
+            subtitle: 'Student cohort engaged in model design & training exercises',
+          },
+          {
+            title: 'Deep Learning Bootcamp — Session Record 3',
+            subtitle: 'Mentored implementation of deep learning pipelines',
+          },
+          {
+            title: 'Deep Learning Bootcamp — Session Record 4',
+            subtitle: 'Collaborative debugging and optimization tuning',
+          },
+          {
+            title: 'Deep Learning Bootcamp — Session Record 5',
+            subtitle: 'Practical lab demonstrations and peer discussions',
+          },
+          {
+            title: 'Deep Learning Bootcamp — Session Record 6',
+            subtitle: 'Student participants & IEEE Education Society mentors',
+          },
+          {
+            title: 'Deep Learning Bootcamp — Session Record 7',
+            subtitle: 'Closing highlights of the two-day intensive bootcamp',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2024-event-1',
           'Two Days Boot Camp on Deep Learning',
@@ -1287,7 +1642,65 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
           { label: 'Higher Education', tone: 'amber' },
           { label: 'Skill Roadmaps', tone: 'cyan' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2024-career-compass/01-img-8324.jpg',
+          '/photos/2024-career-compass/02-img-8375.jpg',
+          '/photos/2024-career-compass/03-img-8383.jpg',
+          '/photos/2024-career-compass/04-img-8387.jpg',
+          '/photos/2024-career-compass/05-img-8390.jpg',
+          '/photos/2024-career-compass/06-img-8392.jpg',
+          '/photos/2024-career-compass/07-img-8393.jpg',
+          '/photos/2024-career-compass/08-img-8394.jpg',
+          '/photos/2024-career-compass/09-img-8396.jpg',
+          '/photos/2024-career-compass/10-img-8398.jpg',
+          '/photos/2024-career-compass/11-img-8411.jpg',
+        ],
+        photoCaptions: [
+          {
+            title: 'Career Compass — Archive Frame 01',
+            subtitle: 'April 16, 2024 · Engineering Career Orientation · Sri Sai Ram Engineering College',
+          },
+          {
+            title: 'Career Compass — Archive Frame 02',
+            subtitle: 'April 16, 2024 · Exploring industry career pathways',
+          },
+          {
+            title: 'Career Compass — Archive Frame 03',
+            subtitle: 'April 16, 2024 · Higher education & skill roadmap briefing',
+          },
+          {
+            title: 'Career Compass — Archive Frame 04',
+            subtitle: 'April 16, 2024 · Interactive mentoring session',
+          },
+          {
+            title: 'Career Compass — Archive Frame 05',
+            subtitle: 'April 16, 2024 · Student engagement & guidance',
+          },
+          {
+            title: 'Career Compass — Archive Frame 06',
+            subtitle: 'April 16, 2024 · Career preparation & Q&A',
+          },
+          {
+            title: 'Career Compass — Archive Frame 07',
+            subtitle: 'April 16, 2024 · Speakers and student participants',
+          },
+          {
+            title: 'Career Compass — Archive Frame 08',
+            subtitle: 'April 16, 2024 · Portfolio & technical readiness tips',
+          },
+          {
+            title: 'Career Compass — Archive Frame 09',
+            subtitle: 'April 16, 2024 · Campus seminar highlights',
+          },
+          {
+            title: 'Career Compass — Archive Frame 10',
+            subtitle: 'April 16, 2024 · Mentorship & peer discussion',
+          },
+          {
+            title: 'Career Compass — Archive Frame 11',
+            subtitle: 'April 16, 2024 · Closing cohort moments',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2024-event-2',
           'Career Compass',
@@ -1304,55 +1717,153 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
       {
         id: '2024-event-3',
         eventNumber: 3,
-        title: 'Chapter Governance & Triumph Record Milestones (2023–2024)',
-        categoryBadge: 'Chapter Milestone',
+        title: 'Boot Camp on Learning Experience Design (LXD)',
+        categoryBadge: '2-Day Design Bootcamp',
         categoryTone: 'amber',
-        meta: 'Throughout 2024 · Sri Sai Ram Engineering College',
-        dateBadge: 'Throughout 2024',
-        dateVenue: 'Sri Sai Ram Engineering College',
-        speakerBadge: 'Faculty Stewardship',
-        resourcePersons: 'Dr. S. Sankari & Chapter Faculty Mentors',
-        committeeBadge: 'Executive Committee',
-        organizingCommittee: '2023–2024 IEEE Education Society SEC Executive Committee',
+        meta: '20–21 June 2024 · Sairam Techno Incubation Conference Hall · Resource Person: Mr. J. Rohan',
+        dateBadge: '20–21 June 2024',
+        dateVenue: 'Sairam Techno Incubation Conference Hall, Sri Sai Ram Engineering College',
+        speakerBadge: 'Guest & Resource Person',
+        resourcePersons:
+          'Mr. J. Rohan (Director of Strategic Planning, Metasage Alliance) & Inaugural Guest Mr. Navaneethakrishnan Ramanathan',
+        committeeBadge: 'Organizing Association',
+        organizingCommittee:
+          'IEEE Education Society SEC SBC in association with IEEE Education Society Madras Section & Metasage Alliance · Coordinator: Dr. S. Sankari',
         description:
-          'Annual chapter governance, student enrollment expansion, and technical mentorship activities compiled in the official 2023–2024 Triumph Record.',
+          'Two-day intensive bootcamp on Learning Experience Design (LXD) equipping faculty and students with human-centered curriculum design, interactive pedagogy, and structured instructional prototyping.',
         overviewSegments: [
-          s('Consolidation of '),
-          s('annual chapter governance', 'amber'),
-          s(', student enrollment expansion, and '),
-          s('peer technical mentorship circles', 'cyan'),
-          s(' documented in the official '),
-          s('2023–2024 Triumph Record', 'amber'),
+          s('Two-day intensive '),
+          s('Learning Experience Design (LXD) bootcamp', 'amber'),
+          s(' hosted at '),
+          s('Sairam Techno Incubation Conference Hall', 'cyan'),
+          s(' in association with '),
+          s('IEEE Education Society Madras Section & Metasage Alliance', 'emerald'),
           s('.'),
         ],
         overviewBullets: [
           {
-            label: 'Triumph Record',
-            text: 'Formal archival compilation of chapter metrics, events, and student recognitions.',
+            label: 'Instructional Design',
+            text: 'Hands-on exploration of learner-centered design frameworks led by Mr. J. Rohan.',
+            tone: 'cyan',
+          },
+          {
+            label: 'Society Collaboration',
+            text: 'Inaugurated by Mr. Navaneethakrishnan Ramanathan (Chairman, IEEE EdSoc Madras Section) and coordinated by Dr. S. Sankari.',
             tone: 'amber',
           },
           {
-            label: 'Mentorship Circles',
-            text: 'Sustained peer-led study groups supporting academic and project continuity.',
-            tone: 'cyan',
+            label: 'SDG 4 Impact',
+            text: 'Advancing modern pedagogical innovation and outcome-driven engineering education.',
+            tone: 'emerald',
           },
         ],
         highlightChips: [
-          { label: '2023–2024 Triumph Record', tone: 'amber' },
-          { label: 'Chapter Governance', tone: 'amber' },
-          { label: 'Mentorship Circles', tone: 'cyan' },
+          { label: 'Learning Experience Design', tone: 'amber' },
+          { label: 'Metasage Alliance', tone: 'cyan' },
+          { label: 'SDG 4 Pedagogy', tone: 'emerald' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2024-bootcamp-lxd/01-poster.jpg',
+          '/photos/2024-bootcamp-lxd/02-001.jpg',
+          '/photos/2024-bootcamp-lxd/03-panel.jpg',
+          '/photos/2024-bootcamp-lxd/04-session-1.jpg',
+          '/photos/2024-bootcamp-lxd/05-session-2.jpg',
+        ],
+        photoCaptions: [
+          {
+            title: 'Boot Camp on Learning Experience Design (LXD) — Official Poster',
+            subtitle: '20–21 June 2024 · Sairam Techno Incubation Conference Hall',
+          },
+          {
+            title: 'LXD Boot Camp — Opening Assembly',
+            subtitle: '20–21 June 2024 · Participants & faculty mentors at Sairam Techno Incubation Hall',
+          },
+          {
+            title: 'Inaugural Dignitaries & Resource Panel',
+            subtitle: 'Mr. Navaneethakrishnan Ramanathan, Mr. J. Rohan & Dr. S. Sankari on stage',
+          },
+          {
+            title: 'Interactive LXD Session — Frame 1',
+            subtitle: '20–21 June 2024 · Collaborative learning experience design exercises',
+          },
+          {
+            title: 'Interactive LXD Session — Frame 2',
+            subtitle: '20–21 June 2024 · Instructional prototyping and cohort engagement',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2024-event-3',
-          'Chapter Governance & Triumph Record Milestones (2023–2024)',
-          'Throughout 2024 · Sri Sai Ram Engineering College',
-          'charter',
+          'Boot Camp on Learning Experience Design (LXD)',
+          '20–21 June 2024 · Sairam Techno Incubation Conference Hall',
+          'workshop',
           { sky: '#efe1cf', paper: '#f7eedb', ink: '#291a10', accent: '#80411a' },
           [
-            'Annual Chapter Governance & Institutional Stewardship',
-            'Student Enrollment Expansion & Peer Mentorship Circles',
-            'Official 2023–2024 Triumph Record Documentation',
+            'Learning Experience Design (LXD) Frameworks & Pedagogy',
+            'Industry Collaboration with Metasage Alliance & IEEE EdSoc MAS',
+            'Human-Centered Curriculum Prototyping',
+          ]
+        ),
+      },
+      {
+        id: '2024-event-4',
+        eventNumber: 4,
+        title: 'Zenith 2024 Outreach',
+        categoryBadge: 'Community Outreach',
+        categoryTone: 'emerald',
+        meta: '2024 · IEEE Education Society SEC Student Branch Chapter Outreach',
+        dateBadge: '2024',
+        dateVenue: 'Bharathipuram, Chromepet, Chennai',
+        speakerBadge: 'Outreach Volunteers',
+        resourcePersons: 'IEEE Education Society SEC Student Volunteers & Coordinators',
+        committeeBadge: 'Organizing Host',
+        organizingCommittee: 'IEEE Education Society SEC Student Branch Chapter',
+        description:
+          'Community educational outreach initiative engaging local school students through interactive STEM activities, mentorship, and SDG-aligned learning experiences.',
+        overviewSegments: [
+          s('Community '),
+          s('educational outreach initiative', 'emerald'),
+          s(' organized by '),
+          s('IEEE Education Society SEC Student Branch Chapter', 'amber'),
+          s(' in Chromepet, Chennai to spark '),
+          s('hands-on STEM curiosity and inclusive learning', 'cyan'),
+          s('.'),
+        ],
+        overviewBullets: [
+          {
+            label: 'School Outreach',
+            text: 'Student volunteers facilitated interactive educational activities in Bharathipuram, Chromepet.',
+            tone: 'emerald',
+          },
+          {
+            label: 'Chapter Service',
+            text: 'Demonstrated IEEE Education Society commitment to SDG 4 quality education beyond campus.',
+            tone: 'amber',
+          },
+        ],
+        highlightChips: [
+          { label: 'Community Outreach', tone: 'emerald' },
+          { label: 'STEM Engagement', tone: 'cyan' },
+          { label: 'SDG 4 Initiative', tone: 'amber' },
+        ],
+        photos: [
+          '/photos/2024-zenith-24/01-zenith-24.jpg',
+        ],
+        photoCaptions: [
+          {
+            title: 'Zenith 2024 Outreach — Field Cohort',
+            subtitle: '2024 · IEEE Education Society Outreach at Chromepet, Chennai',
+          },
+        ],
+        defaultSlides: buildThemedPlates(
+          '2024-event-4',
+          'Zenith 2024 Outreach',
+          '2024 · Chromepet, Chennai',
+          'rural',
+          { sky: '#efe1cf', paper: '#f7eedb', ink: '#291a10', accent: '#80411a' },
+          [
+            'Community STEM Engagement & School Outreach',
+            'IEEE Education Society Student Volunteers in Action',
+            'Advancing Inclusive Quality Education (SDG 4)',
           ]
         ),
       },
@@ -1363,65 +1874,403 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
     editionTitle: 'Royal Purple Edition',
     institution: 'Sri Sai Ram Engineering College',
     summary:
-      'Executive committee transition and membership expansion preparing the chapter for flagship hackathons and immersive field programs.',
+      'High-impact 2025 chapter season featuring ML Sprint 1.0, Automation4SDG – Pitch Fest, Zenith 2025 Outreach, and Nextgen Motivation Talks 2025.',
     events: [
       {
         id: '2025-event-1',
         eventNumber: 1,
-        title: 'New Membership Drive & Executive Committee Transition',
-        categoryBadge: 'Leadership Transition',
-        categoryTone: 'amber',
-        meta: 'August – September 2025 · Sri Sai Ram Engineering College',
-        dateBadge: 'Aug – Sep 2025',
+        title: 'ML Sprint 1.0',
+        categoryBadge: 'Machine Learning Track',
+        categoryTone: 'cyan',
+        meta: '8–12 September 2025 · Sri Sai Ram Engineering College',
+        dateBadge: '8–12 September 2025',
         dateVenue: 'Sri Sai Ram Engineering College',
-        speakerBadge: 'Advisory & Office Bearers',
-        resourcePersons: 'Dr. S. Sankari & Incoming Executive Office Bearers',
-        committeeBadge: 'Incoming Leadership',
-        organizingCommittee: '2025–2026 IEEE Education Society SEC Office Bearers',
+        speakerBadge: 'Technical Mentors',
+        resourcePersons: 'IEEE Education Society Technical Mentors & Student Leads',
+        committeeBadge: 'Organizing Host',
+        organizingCommittee: 'IEEE Education Society SEC Student Branch Chapter',
         description:
-          'Onboarding of the 2025–2026 student executive committee and annual membership recruitment to expand experiential workshops, hackathons, and community outreach.',
+          'Multi-day machine learning sprint guiding student participants through supervised modeling, dataset experimentation, and rapid applied ML prototyping.',
         overviewSegments: [
-          s('Strategic onboarding of the '),
-          s('2025–2026 student executive committee', 'amber'),
-          s(' alongside a campus-wide membership drive expanding '),
-          s('experiential workshops, hackathons', 'cyan'),
-          s(', and '),
-          s('community outreach', 'emerald'),
+          s('Five-day applied '),
+          s('machine learning sprint', 'cyan'),
+          s(' equipping undergraduate cohorts to build, evaluate, and present '),
+          s('real-world ML workflows', 'amber'),
+          s(' under peer and faculty mentorship.'),
+        ],
+        overviewBullets: [
+          {
+            label: 'Applied Modeling',
+            text: 'Hands-on progression from data preparation to supervised model tuning and evaluation.',
+            tone: 'cyan',
+          },
+          {
+            label: 'Sprint Collaboration',
+            text: 'Five-day mentored build culminating in group demonstrations at Sri Sai Ram Engineering College.',
+            tone: 'amber',
+          },
+        ],
+        highlightChips: [
+          { label: 'Machine Learning', tone: 'cyan' },
+          { label: '5-Day Sprint', tone: 'amber' },
+          { label: 'Applied AI', tone: 'emerald' },
+        ],
+        photos: [
+          '/photos/2025-ml-sprint-1/01-ml-sprint-1.jpeg',
+          '/photos/2025-ml-sprint-1/02-ml-sprint-2.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: 'ML Sprint 1.0 — Participants & Faculty Group',
+            subtitle: '8–12 September 2025 · Sri Sai Ram Engineering College',
+          },
+          {
+            title: 'ML Sprint 1.0 — Cohort Assembly',
+            subtitle: '8–12 September 2025 · Student participants & chapter advisors',
+          },
+        ],
+        defaultSlides: buildThemedPlates(
+          '2025-event-1',
+          'ML Sprint 1.0',
+          '8–12 September 2025 · Sri Sai Ram Engineering College',
+          'ai',
+          { sky: '#eadff0', paper: '#f6eedc', ink: '#23162b', accent: '#56276e' },
+          [
+            'Five-Day Applied Machine Learning Sprint',
+            'Hands-On Data Modeling & Peer Mentorship',
+            'Student Cohort Demonstrations',
+          ]
+        ),
+      },
+      {
+        id: '2025-event-2',
+        eventNumber: 2,
+        title: 'Automation4SDG – Pitch Fest',
+        categoryBadge: 'SDG Automation Pitch Fest',
+        categoryTone: 'emerald',
+        meta: '15 September 2025 · Beta Hall, Sri Sai Ram Engineering College · SDGs 4, 11 & 12',
+        dateBadge: '15 September 2025',
+        dateVenue: 'Beta Hall, Sri Sai Ram Engineering College',
+        speakerBadge: 'Jury & Advisors',
+        resourcePersons: 'Faculty Advisors, Industry Evaluators & UiAutomatiX Leads',
+        committeeBadge: 'Organizing Partners',
+        organizingCommittee:
+          'UiAutomatiX Sri Sairam Engineering College in association with IEEE Education Society (Madras Section & SEC IEEE EdSoc SB)',
+        description:
+          'Full-day innovation pitch fest themed "Transforming Automation into Sustainable Solutions", challenging student teams to align RPA and intelligent automation prototypes with UN SDGs 4, 11, and 12.',
+        overviewSegments: [
+          s('Full-day '),
+          s('sustainable automation pitch fest', 'emerald'),
+          s(' hosted at '),
+          s('Beta Hall', 'amber'),
+          s(' in association with '),
+          s('UiAutomatiX & IEEE Education Society', 'cyan'),
+          s(', targeting '),
+          s('UN SDGs 4, 11 & 12', 'emerald'),
           s('.'),
         ],
         overviewBullets: [
           {
-            label: 'Office Bearers Induction',
-            text: 'Leadership handover establishing operational teams for 2025–2026.',
-            tone: 'amber',
+            label: 'SDG Problem Tracks',
+            text: 'Solutions focused on Quality Education (SDG 4), Sustainable Cities (SDG 11), and Responsible Consumption (SDG 12).',
+            tone: 'emerald',
           },
           {
-            label: 'Program Pipeline',
-            text: 'Laid the groundwork for EDXTRA, EDUVERSE 2.0, SIRD Immersion, and EdSpark.',
+            label: 'Prototype Pitching',
+            text: 'Student teams pitched live automation workflows before faculty and industry evaluators.',
             tone: 'cyan',
           },
           {
-            label: 'Community Outreach',
-            text: 'Expanded first-year onboarding aligned with inclusive education (SDG 4).',
+            label: 'Awards & Sponsorship',
+            text: 'Recognized top-performing student teams with certificates and sponsored internship pathways.',
+            tone: 'amber',
+          },
+        ],
+        highlightChips: [
+          { label: 'SDGs 4 · 11 · 12', tone: 'emerald' },
+          { label: 'UiAutomatiX & IEEE EdSoc', tone: 'cyan' },
+          { label: 'Beta Hall Pitch Fest', tone: 'amber' },
+        ],
+        photos: [
+          '/photos/2025-automation4sdg/01-pitch-fest-1.jpg',
+          '/photos/2025-automation4sdg/02-pitch-fest-2.jpg',
+          '/photos/2025-automation4sdg/03-pitch-fest-3.jpg',
+          '/photos/2025-automation4sdg/04-pitch-fest-4.jpg',
+          '/photos/2025-automation4sdg/05-pitch-fest-5.jpg',
+          '/photos/2025-automation4sdg/06-pitch-fest-6.jpg',
+        ],
+        photoCaptions: [
+          {
+            title: 'Automation4SDG – Pitch Fest — Event Highlights',
+            subtitle: '15 September 2025 · Beta Hall · Transforming Automation into Sustainable Solutions',
+          },
+          {
+            title: 'Internship Sponsor Recognition',
+            subtitle: '15 September 2025 · Honoring sponsor support and student achievers',
+          },
+          {
+            title: 'Student Pitch Evaluation & Judging',
+            subtitle: '15 September 2025 · Teams presenting SDG-aligned automation prototypes',
+          },
+          {
+            title: 'Team Mentoring & Live Demo Review',
+            subtitle: '15 September 2025 · Technical evaluation inside Beta Hall',
+          },
+          {
+            title: 'Faculty Panel & Keynote Briefing',
+            subtitle: '15 September 2025 · Opening remarks by IEEE Education Society advisors',
+          },
+          {
+            title: 'Automation4SDG – Pitch Fest — Closing Honors',
+            subtitle: '15 September 2025 · Winners, jury members, and organizing team',
+          },
+        ],
+        defaultSlides: buildThemedPlates(
+          '2025-event-2',
+          'Automation4SDG – Pitch Fest',
+          '15 September 2025 · Beta Hall, Sri Sai Ram Engineering College',
+          'innovation',
+          { sky: '#eadff0', paper: '#f6eedc', ink: '#23162b', accent: '#56276e' },
+          [
+            'Transforming Automation into Sustainable Solutions',
+            'UN SDGs 4, 11 & 12 Student Prototype Pitching',
+            'In Association with UiAutomatiX & IEEE Education Society',
+          ]
+        ),
+      },
+      {
+        id: '2025-event-3',
+        eventNumber: 3,
+        title: 'Zenith 2025 Outreach',
+        categoryBadge: 'Community Outreach',
+        categoryTone: 'emerald',
+        meta: '2025 (October 26, 2025) · LMS Stadium · In Association with Big Bang',
+        dateBadge: '2025',
+        dateVenue: 'LMS Stadium, Sri Sai Ram Engineering College',
+        speakerBadge: 'Outreach Leadership',
+        resourcePersons: 'Mr. V. Prabhu (Executor, IEEE EdSoc) & Dr. S. Sankari (Chapter Advisor)',
+        committeeBadge: 'Organizing Association',
+        organizingCommittee:
+          'SEC IEEE Education Society in association with Big Bang',
+        description:
+          'Interactive outreach carnival engaging school students with hands-on puzzle stations, memory games, STEM demonstrations, and joyful experiential learning.',
+        overviewSegments: [
+          s('Experiential '),
+          s('Zenith 2025 Outreach carnival', 'emerald'),
+          s(' hosted at '),
+          s('LMS Stadium', 'amber'),
+          s(' in association with '),
+          s('Big Bang', 'cyan'),
+          s(', bringing interactive STEM puzzles and creative learning games to young learners.'),
+        ],
+        overviewBullets: [
+          {
+            label: 'Interactive Stations',
+            text: 'Student volunteers designed hands-on stalls including Puzzle Mania and memory challenges.',
+            tone: 'emerald',
+          },
+          {
+            label: 'Collaborative Outreach',
+            text: 'Executed by SEC IEEE Education Society in association with Big Bang.',
+            tone: 'amber',
+          },
+        ],
+        highlightChips: [
+          { label: 'LMS Stadium Outreach', tone: 'emerald' },
+          { label: 'Hands-On STEM Games', tone: 'cyan' },
+          { label: 'SDG 4 Community', tone: 'amber' },
+        ],
+        photos: [
+          '/photos/2025-zenith-25/01-zenith25-poster.jpeg',
+          '/photos/2025-zenith-25/02-zenith25-1.jpeg',
+          '/photos/2025-zenith-25/03-zenith25-2.jpeg',
+          '/photos/2025-zenith-25/04-zenith25-3.jpeg',
+          '/photos/2025-zenith-25/05-zenith25-4.jpeg',
+          '/photos/2025-zenith-25/06-zenith25-5.jpeg',
+          '/photos/2025-zenith-25/07-zenith25-6.jpeg',
+          '/photos/2025-zenith-25/08-zenith25-7.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: "Zenith'25 Outreach — Official Invitation Poster",
+            subtitle: '2025 · SEC IEEE Education Society in association with Big Bang · LMS Stadium',
+          },
+          {
+            title: 'Puzzle Mania Outreach Station',
+            subtitle: '2025 · Young learners engaging in hands-on visual & logic puzzles',
+          },
+          {
+            title: 'Zenith 2025 Outreach — Activity Booth 1',
+            subtitle: '2025 · Student volunteers guiding experiential STEM activities',
+          },
+          {
+            title: 'Zenith 2025 Outreach — Activity Booth 2',
+            subtitle: '2025 · Interactive group games & peer learning',
+          },
+          {
+            title: 'Zenith 2025 Outreach — Activity Booth 3',
+            subtitle: '2025 · Creative problem-solving stations at LMS Stadium',
+          },
+          {
+            title: 'Zenith 2025 Outreach — Activity Booth 4',
+            subtitle: '2025 · Engaging visiting students through playful education',
+          },
+          {
+            title: 'Zenith 2025 Outreach — Activity Booth 5',
+            subtitle: '2025 · Chapter volunteers supporting SDG 4 outreach',
+          },
+          {
+            title: 'Zenith 2025 Outreach — Closing Highlights',
+            subtitle: '2025 · Memorable outreach moments with participants and volunteers',
+          },
+        ],
+        defaultSlides: buildThemedPlates(
+          '2025-event-3',
+          'Zenith 2025 Outreach',
+          '2025 · LMS Stadium · In Association with Big Bang',
+          'rural',
+          { sky: '#eadff0', paper: '#f6eedc', ink: '#23162b', accent: '#56276e' },
+          [
+            "Zenith'25 Outreach in Association with Big Bang",
+            'Interactive STEM Puzzles & Experiential Learning Stations',
+            'Community Impact at LMS Stadium',
+          ]
+        ),
+      },
+      {
+        id: '2025-event-4',
+        eventNumber: 4,
+        title: 'Nextgen Motivation Talks 2025',
+        categoryBadge: 'Global Industry Conclave',
+        categoryTone: 'amber',
+        meta: '2025 (October 28, 2025) · SSR Hall · Speakers: Bruno Cochet & Shanmugam P',
+        dateBadge: '2025',
+        dateVenue: 'SSR Hall, Sri Sai Ram Engineering College',
+        speakerBadge: 'Distinguished Speakers',
+        resourcePersons:
+          'Bruno Cochet (Global Client Center Head, KPMG) & Shanmugam P (Sr. Manager Global Expansion Strategies Lead, Cognizant)',
+        committeeBadge: 'Organizing Partners',
+        organizingCommittee:
+          'IEEE Education Society SEC SBC, IEEE SEC Student Branch & ICT Academy · Advisor: Dr. S. Sankari',
+        description:
+          'NextGen Inspire motivation conclave bringing global corporate leaders from KPMG and Cognizant in association with ICT Academy to inspire engineering undergraduates on resilience, global careers, and continuous growth.',
+        overviewSegments: [
+          s('Flagship '),
+          s('NextGen Inspire Motivation Talk', 'amber'),
+          s(' at '),
+          s('SSR Hall', 'cyan'),
+          s(' in association with '),
+          s('ICT Academy', 'emerald'),
+          s(', featuring global industry leaders '),
+          s('Bruno Cochet (KPMG) & Shanmugam P (Cognizant)', 'cyan'),
+          s('.'),
+        ],
+        overviewBullets: [
+          {
+            label: 'Global Leadership',
+            text: 'Insights from Bruno Cochet (Global Client Center Head, KPMG) and Shanmugam P (Cognizant).',
+            tone: 'cyan',
+          },
+          {
+            label: 'Industry Partnership',
+            text: 'Co-hosted by IEEE Education Society SEC SBC, IEEE SEC Student Branch, and ICT Academy.',
+            tone: 'amber',
+          },
+          {
+            label: 'Student Inspiration',
+            text: 'Empowered undergraduates with practical perspectives on global careers and adaptability.',
             tone: 'emerald',
           },
         ],
         highlightChips: [
-          { label: '2025–2026 ExCom', tone: 'amber' },
-          { label: 'Membership Recruitment', tone: 'cyan' },
-          { label: 'SDG 4 Outreach', tone: 'emerald' },
+          { label: 'KPMG & Cognizant Leaders', tone: 'cyan' },
+          { label: 'ICT Academy Collaboration', tone: 'emerald' },
+          { label: 'SSR Hall Conclave', tone: 'amber' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2025-nextgen-motivation-talks/01-poster.jpeg',
+          '/photos/2025-nextgen-motivation-talks/02-session-1.jpeg',
+          '/photos/2025-nextgen-motivation-talks/03-session-2.jpeg',
+          '/photos/2025-nextgen-motivation-talks/04-session-3.jpeg',
+          '/photos/2025-nextgen-motivation-talks/05-session-4.jpeg',
+          '/photos/2025-nextgen-motivation-talks/06-session-5.jpeg',
+          '/photos/2025-nextgen-motivation-talks/07-session-6.jpeg',
+          '/photos/2025-nextgen-motivation-talks/08-session-7.jpeg',
+          '/photos/2025-nextgen-motivation-talks/09-session-8.jpeg',
+          '/photos/2025-nextgen-motivation-talks/10-session-9.jpeg',
+          '/photos/2025-nextgen-motivation-talks/11-session-10.jpeg',
+          '/photos/2025-nextgen-motivation-talks/12-session-11.jpeg',
+          '/photos/2025-nextgen-motivation-talks/13-session-12.jpeg',
+          '/photos/2025-nextgen-motivation-talks/14-session-13.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: 'NextGen Inspire Motivation Talk — Official Poster',
+            subtitle: '2025 · SSR Hall · Bruno Cochet (KPMG) & Shanmugam P (Cognizant)',
+          },
+          {
+            title: 'Nextgen Motivation Talks — Session Frame 01',
+            subtitle: '2025 · Opening reception & assembly at SSR Hall',
+          },
+          {
+            title: 'Nextgen Motivation Talks — Session Frame 02',
+            subtitle: '2025 · Welcoming distinguished industry speakers',
+          },
+          {
+            title: 'Nextgen Motivation Talks — Session Frame 03',
+            subtitle: '2025 · Keynote address & leadership insights',
+          },
+          {
+            title: 'Nextgen Motivation Talks — Session Frame 04',
+            subtitle: '2025 · Student audience engagement in SSR Hall',
+          },
+          {
+            title: 'Nextgen Motivation Talks — Session Frame 05',
+            subtitle: '2025 · Industry mentorship & global career perspectives',
+          },
+          {
+            title: 'Nextgen Motivation Talks — Session Frame 06',
+            subtitle: '2025 · Interactive dialogue with KPMG & Cognizant leaders',
+          },
+          {
+            title: 'Nextgen Motivation Talks — Session Frame 07',
+            subtitle: '2025 · Faculty coordinators & guest speakers on stage',
+          },
+          {
+            title: 'Nextgen Motivation Talks — Session Frame 08',
+            subtitle: '2025 · Student Q&A and career motivation takeaways',
+          },
+          {
+            title: 'Nextgen Motivation Talks — Session Frame 09',
+            subtitle: '2025 · Conclave highlights with ICT Academy partners',
+          },
+          {
+            title: 'Nextgen Motivation Talks — Session Frame 10',
+            subtitle: '2025 · Speaker felicitation and recognition',
+          },
+          {
+            title: 'Nextgen Motivation Talks — Session Frame 11',
+            subtitle: '2025 · Dignitaries and IEEE Education Society leadership',
+          },
+          {
+            title: 'Nextgen Motivation Talks — Session Frame 12',
+            subtitle: '2025 · Organizing team and student coordinators',
+          },
+          {
+            title: 'Nextgen Motivation Talks — Session Frame 13',
+            subtitle: '2025 · Closing group photo at SSR Hall',
+          },
+        ],
         defaultSlides: buildThemedPlates(
-          '2025-event-1',
-          'New Membership Drive & Executive Committee Transition',
-          'August – September 2025 · Sri Sai Ram Engineering College',
+          '2025-event-4',
+          'Nextgen Motivation Talks 2025',
+          '2025 · SSR Hall · Bruno Cochet & Shanmugam P',
           'keynote',
           { sky: '#eadff0', paper: '#f6eedc', ink: '#23162b', accent: '#56276e' },
           [
-            '2025–2026 Student Executive Committee Onboarding',
-            'Campus-Wide Annual Membership Recruitment Drive',
-            'Roadmap for Experiential Workshops & Hackathons',
+            'NextGen Inspire Conclave with KPMG & Cognizant Leaders',
+            'In Association with IEEE EdSoc & ICT Academy',
+            'Student Motivation & Global Career Readiness',
           ]
         ),
       },
@@ -1482,7 +2331,20 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
           { label: 'Real-Time Prototypes', tone: 'cyan' },
           { label: 'Sairam Techno Incubator', tone: 'amber' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2026-edxtra/01-edxtra-1.png',
+          '/photos/2026-edxtra/02-edxtra-2.png',
+        ],
+        photoCaptions: [
+          {
+            title: 'EDXTRA 2026 Hackathon — Archive Frame 1',
+            subtitle: 'March 16, 2026 · Apple Hall, Dept. of IT · SDGs 4, 9 & 12',
+          },
+          {
+            title: 'EDXTRA 2026 Hackathon — Archive Frame 2',
+            subtitle: 'March 16, 2026 · Mentored by Rajesh Bhoopalan & Vigneshwara K',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2026-event-1',
           'EDXTRA 2026 Hackathon',
@@ -1589,7 +2451,45 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
             summary: 'Technical domain and engineering general knowledge quiz.',
           },
         ],
-        photos: [],
+        photos: [
+          '/photos/2026-eduverse/01-eduverse-invitation.jpg',
+          '/photos/2026-eduverse/02-img-0199.jpg',
+          '/photos/2026-eduverse/03-img-0781.jpg',
+          '/photos/2026-eduverse/04-img-0995.jpg',
+          '/photos/2026-eduverse/05-img-1010.jpg',
+          '/photos/2026-eduverse/06-img-1186.jpg',
+          '/photos/2026-eduverse/07-img-1224.jpg',
+        ],
+        photoCaptions: [
+          {
+            title: 'EDUVERSE Extravaganza 2.0 — Official Invitation',
+            subtitle: 'August 13–14, 2026 · Nationwide Tech & Talent Festival · ₹40,000 Prize Pool',
+          },
+          {
+            title: 'EDUVERSE Extravaganza 2.0 — Event Highlight 1',
+            subtitle: 'Sri Sai Ram Engineering College · In association with Softrate & The CorporateWorms',
+          },
+          {
+            title: 'EDUVERSE Extravaganza 2.0 — Competition Floor',
+            subtitle: 'Student participants working across technical and strategy tracks',
+          },
+          {
+            title: 'EDUVERSE Extravaganza 2.0 — Event Highlight 3',
+            subtitle: 'Flagship competitions & live evaluation rounds',
+          },
+          {
+            title: 'EDUVERSE Extravaganza 2.0 — Event Highlight 4',
+            subtitle: 'Student teams & distinguished panel interaction',
+          },
+          {
+            title: 'EDUVERSE Extravaganza 2.0 — Event Highlight 5',
+            subtitle: 'Two-day festival showcase & awards proceedings',
+          },
+          {
+            title: 'EDUVERSE Extravaganza 2.0 — Volunteers & Organizing Team',
+            subtitle: 'Student volunteers and organizing committee with certificates',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2026-event-2',
           'EDUVERSE Extravaganza 2.0',
@@ -1650,7 +2550,45 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
           { label: 'SDGs 4, 11 & 17', tone: 'emerald' },
           { label: 'First-Year Field Visit', tone: 'cyan' },
         ],
-        photos: [],
+        photos: [
+          '/photos/2026-sird/01-sird-1.jpeg',
+          '/photos/2026-sird/02-sird-2.jpeg',
+          '/photos/2026-sird/03-sird-3.jpeg',
+          '/photos/2026-sird/04-sird-4.jpeg',
+          '/photos/2026-sird/05-sird-5.jpeg',
+          '/photos/2026-sird/06-sird-6.jpeg',
+          '/photos/2026-sird/07-sird-7.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: 'SIRD Immersion Program — Field Visit 1',
+            subtitle: 'State Institute of Rural Development · First-Year Student Immersion',
+          },
+          {
+            title: 'SIRD Immersion Program — Field Visit 2',
+            subtitle: 'Exploring Local Sustainable Development Goals (LSDGs) & rural governance',
+          },
+          {
+            title: 'SIRD Immersion Program — Field Visit 3',
+            subtitle: 'Experiential civic engineering & community welfare learning',
+          },
+          {
+            title: 'SIRD Immersion Program — Field Visit 4',
+            subtitle: 'Interactive field sessions with SIRD facilitators & faculty mentors',
+          },
+          {
+            title: 'SIRD Immersion Program — Field Visit 5',
+            subtitle: 'On-ground study of sustainable village infrastructure models',
+          },
+          {
+            title: 'SIRD Immersion Program — Field Visit 6',
+            subtitle: 'First-year cohort group engagement · SDGs 4, 11 & 17',
+          },
+          {
+            title: 'SIRD Immersion Program — Field Visit 7',
+            subtitle: 'Closing field immersion highlights at SIRD',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2026-event-3',
           'SIRD Immersion Program',
@@ -1721,7 +2659,20 @@ export const ARCHIVE_DATA: Record<string, YearArchive> = {
               'JavaScript core concepts, DOM manipulation, building interactive websites, and introduction to AI-powered web development tools.',
           },
         ],
-        photos: [],
+        photos: [
+          '/photos/2026-edspark/01-edspark-1.jpeg',
+          '/photos/2026-edspark/02-edspark-2.jpeg',
+        ],
+        photoCaptions: [
+          {
+            title: 'EdSpark 1.0 — Online Workshop Frame 1',
+            subtitle: 'October 10–11, 2026 · HTML, CSS, Flexbox & JavaScript via Google Meet',
+          },
+          {
+            title: 'EdSpark 1.0 — Online Workshop Frame 2',
+            subtitle: 'October 11, 2026 · Coordinated by Lakshan M, Rifaath Fathimah S & Mythili R',
+          },
+        ],
         defaultSlides: buildThemedPlates(
           '2026-event-4',
           'EdSpark 1.0 – Web Development & AI Workshop',

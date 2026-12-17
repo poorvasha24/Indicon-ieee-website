@@ -234,6 +234,8 @@ export default function CircularCarousel({
     delays: number[];
   } | null>(null);
   const count = Math.max(1, list.length);
+  const isSingle = list.length <= 1;
+  const effectiveDraggable = draggable && !isSingle;
   const shape: CarouselPreset = PRESETS[preset] ? preset : 'cylinder';
   const layout = PRESETS[shape];
   const axis = layout.axis;
@@ -355,10 +357,10 @@ export default function CircularCarousel({
     cardW,
     cardH,
     intro: reduced ? ('none' as CarouselIntro) : intro,
-    autoplay: reduced ? ('off' as CarouselAutoplay) : autoplay,
+    autoplay: reduced || isSingle ? ('off' as CarouselAutoplay) : autoplay,
     speed,
     interval: Math.max(0.5, interval),
-    draggable,
+    draggable: effectiveDraggable,
     momentum: clamp(momentum, 0, 1),
     snap,
     pauseOnHover,
@@ -395,6 +397,7 @@ export default function CircularCarousel({
     if (!smooth) {
       setReady(false);
       setLeaving(null);
+      cardRefs.current = cardRefs.current.slice(0, next.length);
       setList(next);
     }
     const sources = next.slice(0, 16).map((item) => item.src);
@@ -484,8 +487,16 @@ export default function CircularCarousel({
           [-s.cardW / 2, s.cardH / 2],
           [s.cardW / 2, s.cardH / 2],
         ];
-        const limit = s.layout.window ? s.layout.window * s.step : 180;
-        for (let a = -limit; a <= limit; a += limit / 24) {
+        const limit =
+          s.count <= 1
+            ? 0
+            : s.layout.window
+              ? s.layout.window * s.step
+              : s.count <= 4
+                ? 180
+                : Math.min(180, Math.max(48, s.step * 1.55));
+        const stepAngle = limit > 0 ? limit / 24 : 1;
+        for (let a = -limit; a <= limit; a += stepAngle) {
           for (const [cx, cy] of corners) {
             let p: [number, number, number];
             if (s.axis === 'x') {
@@ -595,7 +606,7 @@ export default function CircularCarousel({
           state.target !== null;
       }
 
-      if (s.autoplay === 'step' && !paused && !state.intro && state.introDone) {
+      if (s.count > 1 && s.autoplay === 'step' && !paused && !state.intro && state.introDone) {
         if (!state.stepAt) state.stepAt = now + s.interval * 1000;
         if (now >= state.stepAt) {
           state.target = (state.target ?? nearest(state.angle)) + s.step * state.dir;
@@ -785,6 +796,11 @@ export default function CircularCarousel({
   const focusIndex = useCallback((index: number) => {
     const state = stateRef.current;
     const s = settingsRef.current;
+    if (s.count <= 1) {
+      state.target = 0;
+      wakeRef.current();
+      return;
+    }
     let target = -index * s.step;
     target += 360 * Math.round((state.angle - target) / 360);
     state.target = target;
@@ -795,6 +811,7 @@ export default function CircularCarousel({
   const stepBy = useCallback((delta: number) => {
     const state = stateRef.current;
     const s = settingsRef.current;
+    if (s.count <= 1) return;
     const base = state.target ?? Math.round(state.angle / s.step) * s.step;
     state.target = base - delta * s.step * (s.layout.inward ? -1 : 1);
     state.holdUntil = performance.now() + 2800;
@@ -812,7 +829,7 @@ export default function CircularCarousel({
   const handlePointerDown = (event: PointerEvent<HTMLDivElement>) => {
     const state = stateRef.current;
     state.suppressClick = false;
-    if (!draggable || event.button !== 0) return;
+    if (!settingsRef.current.draggable || event.button !== 0) return;
     state.press = {
       id: event.pointerId,
       x: event.clientX,
@@ -1040,7 +1057,7 @@ export default function CircularCarousel({
       data-axis={axis}
       data-shape={shape}
       data-ready={ready ? '' : undefined}
-      data-draggable={draggable ? '' : undefined}
+      data-draggable={effectiveDraggable ? '' : undefined}
       data-dragging={dragging ? '' : undefined}
       onPointerDown={handlePointerDown}
       onPointerMove={handlePointerMove}

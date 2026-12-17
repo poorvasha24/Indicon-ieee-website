@@ -10,6 +10,7 @@ import {
   computeFocusedBookPose,
   computeOpeningTimeline,
   createInitialExperienceState,
+  getActiveBooksSpec,
   handleShelfPointerClick,
   returnToShelf,
 } from './bookState';
@@ -129,4 +130,18 @@ test('computeFocusedBookPose centers book vertically and scales responsively for
 
   const desktopOpen = computeFocusedBookPose(16 / 9, 1);
   assert.ok(desktopOpen.x > 0);
+});
+
+test('getActiveBooksSpec hides year books with zero events', () => {
+  const filtered = getActiveBooksSpec({
+    '2022': { events: [{}] },
+    '2023': { events: [] },
+    '2024': { events: [{}] },
+    '2025': { events: [] },
+    '2026': { events: [{}] },
+  });
+  assert.deepEqual(
+    filtered.map((b) => b.year),
+    ['2022', '2024', '2026']
+  );
 });

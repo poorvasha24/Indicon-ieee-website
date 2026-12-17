@@ -448,7 +448,7 @@ body,
 .carousel-stage-wrap {
   position: relative;
   width: 100%;
-  height: clamp(380px, 53vh, 510px);
+  height: clamp(460px, 64vh, 650px);
   flex: 0 0 auto;
 }
 
@@ -912,6 +912,10 @@ body,
   transition: box-shadow 0.28s ease;
 }
 
+.circular-carousel__frame--contain {
+  background-color: #110d09;
+}
+
 /* Warm Gold Border Around Active Front-Center Curved Card */
 .circular-carousel__card[data-active='true'] .circular-carousel__frame {
   border-top: 2px solid rgba(244, 204, 114, 0.9);
@@ -1044,7 +1048,7 @@ body,
   }
 
   .carousel-stage-wrap {
-    height: clamp(270px, 40vh, 350px);
+    height: clamp(320px, 48vh, 430px);
   }
 
   .carousel-event-about {
